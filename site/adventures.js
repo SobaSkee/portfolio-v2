@@ -1,0 +1,6 @@
+const slides=[...document.querySelectorAll('.adventure-slide')];
+const selectors=[...document.querySelectorAll('[data-slide]')];
+const previous=document.querySelector('#adventure-prev'),next=document.querySelector('#adventure-next');
+let current=0;
+function show(index){current=Math.max(0,Math.min(slides.length-1,index));slides.forEach((slide,i)=>slide.hidden=i!==current);selectors.forEach((button,i)=>button.setAttribute('aria-pressed',String(i===current)));document.querySelector('#adventure-caption').textContent=slides[current].dataset.caption;previous.hidden=current===0;next.hidden=current===slides.length-1;document.querySelector('#adventure-status').textContent=`Photo ${current+1} of ${slides.length}: ${slides[current].dataset.caption}`;}
+if(slides.length){selectors.forEach(button=>button.addEventListener('click',()=>show(Number(button.dataset.slide))));previous.addEventListener('click',()=>{show(current-1);if(previous.hidden)selectors[current].focus({preventScroll:true});});next.addEventListener('click',()=>{show(current+1);if(next.hidden)selectors[current].focus({preventScroll:true});});document.querySelector('.adventures').addEventListener('keydown',event=>{if(event.key==='ArrowLeft'||event.key==='ArrowRight'){event.preventDefault();show(current+(event.key==='ArrowLeft'?-1:1));selectors[current].focus({preventScroll:true});}});}

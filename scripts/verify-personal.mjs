@@ -1,0 +1,40 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {clockParts} from '../dist/flip-clock.js';
+const winter=clockParts(new Date('2026-12-18T04:59:59Z'));
+const midnight=clockParts(new Date('2026-12-18T05:00:00Z'));
+assert.equal(winter.digits,'115959');assert.equal(midnight.digits,'120000');assert(midnight.date.includes('Dec 18'));
+assert.equal(winter.period,'PM');assert.equal(midnight.period,'AM');
+const noon=clockParts(new Date('2026-12-17T17:00:00Z'));assert.equal(noon.time,'12:00:00 PM');assert.equal(clockParts(new Date('2026-12-17T18:00:00Z')).time,'01:00:00 PM');
+assert.equal(winter.zone,'New York · EST');assert.equal(clockParts(new Date('2026-07-01T16:00:00Z')).zone,'New York · EDT');
+const html=fs.readFileSync('dist/index.html','utf8');
+assert(html.includes('A beach somewhere in Pingtan, China · Nov 2026'));assert(html.includes('family’s restaurant'));assert(html.includes('one prompt approval at a time'));assert(!html.includes('class="intro-personal"'));assert(html.includes('Stanley_Ke_Resume_Oct_2026.pdf'));assert(!html.includes('Stanley_Ke_Resume_Jan_2026.pdf'));assert(html.includes('id="microsoft-details"'));assert(!html.includes('Intro to Databases'));assert(html.includes('UF College of Medicine'));
+assert(html.includes('https://open.spotify.com/track/3UVVDIkcEJSqpUcTIpC8b4'));assert(html.includes('Technicolor'));assert(!html.includes('work-hint'));assert(!html.includes('city-backlink'));assert(!html.includes('project-microsoft'));assert(html.indexOf('local-time')<html.indexOf('paper-canvas'));assert(html.includes('A snapshot of my journey'));
+assert(!html.includes('(Jan 2026)'));assert(!html.includes('paper-ride'));assert(!html.includes('paper-reset'));assert(!html.includes('paper-pause'));
+console.log('Personal touches verified: New York midnight/date and DST formatting, photo/story, selected song, résumé, and zoom-only controls.');
+
+const theme=fs.readFileSync('dist/theme-init.js','utf8');
+const {runInNewContext}=await import('node:vm');
+const document={documentElement:{dataset:{},style:{}}};
+runInNewContext(theme,{document,location:{search:''},localStorage:{getItem:()=>null},matchMedia:()=>({matches:true}),URLSearchParams});
+assert.equal(document.documentElement.dataset.theme,'light','New visitors start in light mode even with dark OS preference');
+
+const {playbackIsActive}=await import('../dist/song-player.js');
+assert(playbackIsActive({isPaused:false,isBuffering:false,duration:30000,position:2000}));
+assert(!playbackIsActive({isPaused:true,isBuffering:false}));
+assert(!playbackIsActive({isPaused:false,isBuffering:true}));
+assert(!playbackIsActive({isPaused:false,isBuffering:false,duration:30000,position:30000}));
+console.log('Music state checks passed: animation follows playing, paused, buffering, and completed playback.');
+
+const curated=JSON.parse(fs.readFileSync('content/projects.json','utf8'));
+for(const id of ['handtracking','mario','grocergo'])assert(!curated.some(p=>p.id===id));
+assert(curated.some(p=>p.id==='powerlegal'));assert(curated.some(p=>p.id==='gitflow'));
+assert(!curated.find(p=>p.id==='winghacks').paragraphs);
+assert(!html.includes('class="technology-list"'));assert(html.includes('Technologies:'));
+assert(!html.includes('data-place="play"'));assert(html.includes('Have something you’re excited to build and talk about?'));
+const nav=html.match(/<nav aria-label="Main navigation">(.*?)<\/nav>/s)[1];
+assert(nav.includes('>About</a>'));assert(nav.includes('>Blog</a>'));assert.equal((nav.match(/<a /g)||[]).length,2);
+const experience=html.slice(html.indexOf('<section id="experience"'),html.indexOf('<section class="paper-scene"'));
+assert(!/67%|1,500|10,000|30\+/.test(experience));
+assert(html.includes('class="spotify-engine" aria-hidden="true"'));
+console.log('Curation verified: eight selected projects, concise copy, technology labels, two navigation links, and private playback engine.');

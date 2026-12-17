@@ -1,37 +1,19 @@
 {
   "name": "portfolio-v2",
+  "version": "1.0.0",
   "private": true,
-  "version": "0.0.0",
   "type": "module",
-  "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "lint": "eslint .",
-    "preview": "vite preview"
+  "description": "Stanley Ke\u2019s personal portfolio with an interactive paper NYC miniature",
+  "engines": {
+    "node": ">=20"
   },
-  "dependencies": {
-    "@emailjs/browser": "^4.4.1",
-    "@tailwindcss/vite": "^4.1.8",
-    "gsap": "^3.13.0",
-    "nes.css": "^2.2.1",
-    "react": "^19.1.0",
-    "react-dom": "^19.1.0",
-    "react-icons": "^5.5.0",
-    "react-router-dom": "^7.6.1",
-    "tailwindcss": "^4.1.8"
+  "scripts": {
+    "dev": "npm run build && node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs",
+    "check": "node scripts/verify-home.mjs && node scripts/verify-paper.mjs && node scripts/verify-features.mjs && node scripts/verify-personal.mjs && node scripts/verify-sedan-details.mjs"
   },
   "devDependencies": {
-    "@eslint/js": "^9.25.0",
-    "@svgr/rollup": "^8.1.0",
-    "@types/react": "^19.1.2",
-    "@types/react-dom": "^19.1.2",
-    "@vitejs/plugin-react": "^4.4.1",
-    "autoprefixer": "^10.4.21",
-    "eslint": "^9.25.0",
-    "eslint-plugin-react-hooks": "^5.2.0",
-    "eslint-plugin-react-refresh": "^0.4.19",
-    "globals": "^16.0.0",
-    "postcss": "^8.5.4",
-    "vite": "^6.3.5"
+    "marked": "18.4.2"
   }
 }

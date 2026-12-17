@@ -1,0 +1,12 @@
+<section class="paper-scene" aria-label="Interactive paper city">
+<div class="scene-top"><div class="local-clock" aria-label="Stanley’s local time"><div class="flip-clock" role="timer" aria-live="off" aria-label="New York time" id="local-time"><span class="clock-fallback">New York time</span></div><p class="clock-meta"><time id="clock-date"></time><span id="clock-zone">New York · America/New_York</span></p></div>
+</div><div id="paper-world">
+<canvas id="paper-canvas" tabindex="0" aria-keyshortcuts="Space + -" aria-label="Paper New York City neighborhood. Drag to orbit, use arrow keys to rotate, plus or minus to zoom, and Space to pause. Select a landmark to explore the portfolio."></canvas>
+<div class="scene-labels"><button data-place="projects" aria-label="Projects · The studio">Projects</button><button data-place="experience" aria-label="Experience · The office tower">Experience</button><button data-place="about" aria-label="About · The family restaurant">About</button><button data-place="contact" aria-label="Hello · The post office">Hello</button></div>
+<button id="paper-theme-toggle" aria-label="Switch to dark mode" title="Switch to dark mode"></button>
+<div id="paper-fallback" hidden><p>The paper city couldn’t load here.</p><p>You can still explore all my work below.</p><button class="inline-action" data-scroll="work">See selected work</button></div>
+</div>
+<div class="scene-controls" aria-label="Paper city controls"><div class="camera-controls"><button id="paper-zoom-in" aria-label="Zoom in">+</button><button id="paper-zoom-out" aria-label="Zoom out">−</button></div></div>
+<h2 class="scene-caption">A snapshot of my journey in this little city</h2>
+<p id="scene-status" class="sr-only" role="status" aria-live="polite"></p>
+</section>

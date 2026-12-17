@@ -1,0 +1,144 @@
+[
+  {
+    "id": "winghacks",
+    "title": "WiNGHacks",
+    "date": "2026–present",
+    "description": "Built the live WiNGHacks website and hacker portal for roughly 300 expected participants, covering applications, organizer reviews, decisions, and RSVPs, with custom email confirmations and cron-scheduled reminders.",
+    "technologies": [
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "Clerk",
+      "Nodemailer",
+      "GitHub Actions"
+    ],
+    "image": "winghacks.webp",
+    "imageAlt": "The live WiNGHacks website",
+    "links": {
+      "Website": "https://www.winghacks.com/",
+      "GitHub": "https://github.com/WiNGHacks/WiNGHacks-Website"
+    }
+  },
+  {
+    "id": "caneeye",
+    "title": "CaneEye",
+    "date": "Sep 2026",
+    "description": "A wearable assistant for blind and low-vision walkers, built at ShellHacks 2026. It pairs a phone’s depth camera with a 360° camera to help people locate objects, get hand guidance, and notice approaching traffic through speech and vibration.",
+    "technologies": [
+      "Swift",
+      "Python",
+      "Gemini",
+      "Apple Vision",
+      "TrueDepth",
+      "YOLO11",
+      "ElevenLabs"
+    ],
+    "image": "caneeye.webp",
+    "imageAlt": "CaneEye project demonstration",
+    "links": {
+      "Devpost": "https://devpost.com/software/cane-t7v4oi"
+    }
+  },
+  {
+    "id": "powerlegal",
+    "title": "PowerLegal",
+    "date": "Oct 2025",
+    "description": "An AI workspace that helps legal teams gather records, prepare client messages, and research cases. Cooperating agents handle these tasks in parallel, keeping case information in one dashboard. Won the Morgan & Morgan AI Legal Tender Challenge at Knight Hacks VIII.",
+    "technologies": [
+      "Next.js",
+      "TypeScript",
+      "Python",
+      "Google ADK",
+      "Supabase",
+      "Gemini"
+    ],
+    "image": "powerlegal.webp",
+    "imageAlt": "PowerLegal case management dashboard from Devpost",
+    "links": {
+      "GitHub": "https://github.com/Kavipatel0/KnightHacks",
+      "Devpost": "https://devpost.com/software/eagleeye-powerlegal"
+    }
+  },
+  {
+    "id": "gitflow",
+    "title": "GitFlow",
+    "date": "Sep 2025",
+    "description": "An interactive map for exploring GitHub repositories, with AI explanations and an app-viewer prototype. I built the backend that clones repositories and launches them in Docker so people can try projects without setting them up locally. Won the GitHub prize at ShellHacks 2025.",
+    "technologies": [
+      "React",
+      "ReactFlow",
+      "FastAPI",
+      "Express",
+      "Docker",
+      "Gemini",
+      "OpenAI",
+      "ElevenLabs"
+    ],
+    "image": "gitflow.webp",
+    "imageAlt": "GitFlow repository exploration interface from Devpost",
+    "links": {
+      "GitHub": "https://github.com/hieunguyent12/shellhacks25",
+      "Devpost": "https://devpost.com/software/gitflow-bzwcov"
+    }
+  },
+  {
+    "id": "swamphacks",
+    "title": "SwampHacks",
+    "date": "2026",
+    "description": "A hackathon portal built with the team to bring applications, badges, inventory, teams, and application history into one place.",
+    "technologies": [],
+    "image": null,
+    "imageNote": "I’ll add a public preview here when one is available.",
+    "links": {}
+  },
+  {
+    "id": "picklepals",
+    "title": "PicklePals",
+    "date": "2025",
+    "description": "A way to share and discover pickleball courts. Built for the game that gets me away from my keyboard.",
+    "technologies": [
+      "Next.js",
+      "MongoDB",
+      "Mapbox API"
+    ],
+    "image": "picklepals.webp",
+    "imageAlt": "PicklePals court discovery interface",
+    "links": {
+      "GitHub": "https://github.com/SobaSkee/PicklePals"
+    }
+  },
+  {
+    "id": "gatorai",
+    "title": "GatorAI Website",
+    "date": "2025",
+    "description": "A website introducing the Gator AI Club and helping students find their way into the community.",
+    "technologies": [
+      "React",
+      "Tailwind CSS",
+      "Framer Motion",
+      "Three.js"
+    ],
+    "image": "gatorai.webp",
+    "imageAlt": "GatorAI club website",
+    "links": {
+      "Website": "https://vercel-mirror-ten.vercel.app/"
+    }
+  },
+  {
+    "id": "fortnite",
+    "title": "Fortnite Pathfinder",
+    "date": "Sep 2024",
+    "description": "Finding paths across Fortnite maps with Dijkstra’s algorithm and A*.",
+    "technologies": [
+      "React",
+      "Node.js",
+      "Vite"
+    ],
+    "image": "fortnite-pathfinder.webp",
+    "imageAlt": "Fortnite Pathfinder map and routing interface",
+    "links": {
+      "Website": "https://fortnite-pathfinder.vercel.app/"
+    }
+  }
+]

@@ -1,0 +1,1 @@
+(()=>{let saved;try{saved=localStorage.getItem('stanley-theme');}catch{}const requested=new URLSearchParams(location.search).get('theme');const theme=requested==='light'||requested==='dark'?requested:saved==='light'||saved==='dark'?saved:'light';document.documentElement.dataset.theme=theme;document.documentElement.style.colorScheme=theme;})();

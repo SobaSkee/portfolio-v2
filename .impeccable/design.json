@@ -1,0 +1,919 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-17T19:34:28.423017+00:00",
+  "title": "Design System: Stanley Ke Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "White Paper",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(27% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Charcoal Ink",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(27% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Gray",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(27% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Charcoal Accent",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(27% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Hairline Gray",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(27% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "field": {
+        "role": "neutral",
+        "displayName": "Field",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(27% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "soft": {
+        "role": "neutral",
+        "displayName": "Soft",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(27% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "focus": {
+        "role": "neutral",
+        "displayName": "Focus",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(27% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "danger": {
+        "role": "neutral",
+        "displayName": "Danger",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(27% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "success": {
+        "role": "neutral",
+        "displayName": "Success",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(27% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "dark-paper": {
+        "role": "neutral",
+        "displayName": "Dark Paper",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(27% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "dark-ink": {
+        "role": "neutral",
+        "displayName": "Dark Ink",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(27% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "dark-muted": {
+        "role": "neutral",
+        "displayName": "Dark Muted",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(27% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "dark-accent": {
+        "role": "neutral",
+        "displayName": "Dark Accent",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(27% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "dark-line": {
+        "role": "neutral",
+        "displayName": "Dark Line",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(27% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "dark-field": {
+        "role": "neutral",
+        "displayName": "Dark Field",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(27% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "dark-soft": {
+        "role": "neutral",
+        "displayName": "Dark Soft",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(27% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "dark-focus": {
+        "role": "neutral",
+        "displayName": "Dark Focus",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(27% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "dark-danger": {
+        "role": "neutral",
+        "displayName": "Dark Danger",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(27% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "dark-success": {
+        "role": "neutral",
+        "displayName": "Dark Success",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(27% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "reveal-projects": {
+        "role": "secondary",
+        "displayName": "Work Rose",
+        "tonalRamp": [
+          "oklch(15% 0.027 40)",
+          "oklch(27% 0.054 40)",
+          "oklch(39% 0.076 40)",
+          "oklch(51% 0.090 40)",
+          "oklch(63% 0.090 40)",
+          "oklch(75% 0.072 40)",
+          "oklch(87% 0.045 40)",
+          "oklch(95% 0.018 40)"
+        ]
+      },
+      "label-projects-ground": {
+        "role": "neutral",
+        "displayName": "Work Rose Label Ground",
+        "tonalRamp": [
+          "oklch(15% 0.012 40)",
+          "oklch(27% 0.024 40)",
+          "oklch(39% 0.034 40)",
+          "oklch(51% 0.040 40)",
+          "oklch(63% 0.040 40)",
+          "oklch(75% 0.032 40)",
+          "oklch(87% 0.020 40)",
+          "oklch(95% 0.008 40)"
+        ]
+      },
+      "label-projects-ink": {
+        "role": "neutral",
+        "displayName": "Work Rose Label Ink",
+        "tonalRamp": [
+          "oklch(15% 0.012 40)",
+          "oklch(27% 0.024 40)",
+          "oklch(39% 0.034 40)",
+          "oklch(51% 0.040 40)",
+          "oklch(63% 0.040 40)",
+          "oklch(75% 0.032 40)",
+          "oklch(87% 0.020 40)",
+          "oklch(95% 0.008 40)"
+        ]
+      },
+      "reveal-experience": {
+        "role": "secondary",
+        "displayName": "Office Blue",
+        "tonalRamp": [
+          "oklch(15% 0.027 240)",
+          "oklch(27% 0.054 240)",
+          "oklch(39% 0.076 240)",
+          "oklch(51% 0.090 240)",
+          "oklch(63% 0.090 240)",
+          "oklch(75% 0.072 240)",
+          "oklch(87% 0.045 240)",
+          "oklch(95% 0.018 240)"
+        ]
+      },
+      "label-experience-ground": {
+        "role": "neutral",
+        "displayName": "Office Blue Label Ground",
+        "tonalRamp": [
+          "oklch(15% 0.012 240)",
+          "oklch(27% 0.024 240)",
+          "oklch(39% 0.034 240)",
+          "oklch(51% 0.040 240)",
+          "oklch(63% 0.040 240)",
+          "oklch(75% 0.032 240)",
+          "oklch(87% 0.020 240)",
+          "oklch(95% 0.008 240)"
+        ]
+      },
+      "label-experience-ink": {
+        "role": "neutral",
+        "displayName": "Office Blue Label Ink",
+        "tonalRamp": [
+          "oklch(15% 0.012 240)",
+          "oklch(27% 0.024 240)",
+          "oklch(39% 0.034 240)",
+          "oklch(51% 0.040 240)",
+          "oklch(63% 0.040 240)",
+          "oklch(75% 0.032 240)",
+          "oklch(87% 0.020 240)",
+          "oklch(95% 0.008 240)"
+        ]
+      },
+      "reveal-about": {
+        "role": "secondary",
+        "displayName": "Restaurant Ochre",
+        "tonalRamp": [
+          "oklch(15% 0.027 65)",
+          "oklch(27% 0.054 65)",
+          "oklch(39% 0.076 65)",
+          "oklch(51% 0.090 65)",
+          "oklch(63% 0.090 65)",
+          "oklch(75% 0.072 65)",
+          "oklch(87% 0.045 65)",
+          "oklch(95% 0.018 65)"
+        ]
+      },
+      "label-about-ground": {
+        "role": "neutral",
+        "displayName": "Restaurant Ochre Label Ground",
+        "tonalRamp": [
+          "oklch(15% 0.012 65)",
+          "oklch(27% 0.024 65)",
+          "oklch(39% 0.034 65)",
+          "oklch(51% 0.040 65)",
+          "oklch(63% 0.040 65)",
+          "oklch(75% 0.032 65)",
+          "oklch(87% 0.020 65)",
+          "oklch(95% 0.008 65)"
+        ]
+      },
+      "label-about-ink": {
+        "role": "neutral",
+        "displayName": "Restaurant Ochre Label Ink",
+        "tonalRamp": [
+          "oklch(15% 0.012 65)",
+          "oklch(27% 0.024 65)",
+          "oklch(39% 0.034 65)",
+          "oklch(51% 0.040 65)",
+          "oklch(63% 0.040 65)",
+          "oklch(75% 0.032 65)",
+          "oklch(87% 0.020 65)",
+          "oklch(95% 0.008 65)"
+        ]
+      },
+      "reveal-contact": {
+        "role": "secondary",
+        "displayName": "Post Office Green",
+        "tonalRamp": [
+          "oklch(15% 0.027 130)",
+          "oklch(27% 0.054 130)",
+          "oklch(39% 0.076 130)",
+          "oklch(51% 0.090 130)",
+          "oklch(63% 0.090 130)",
+          "oklch(75% 0.072 130)",
+          "oklch(87% 0.045 130)",
+          "oklch(95% 0.018 130)"
+        ]
+      },
+      "label-contact-ground": {
+        "role": "neutral",
+        "displayName": "Post Office Green Label Ground",
+        "tonalRamp": [
+          "oklch(15% 0.012 130)",
+          "oklch(27% 0.024 130)",
+          "oklch(39% 0.034 130)",
+          "oklch(51% 0.040 130)",
+          "oklch(63% 0.040 130)",
+          "oklch(75% 0.032 130)",
+          "oklch(87% 0.020 130)",
+          "oklch(95% 0.008 130)"
+        ]
+      },
+      "label-contact-ink": {
+        "role": "neutral",
+        "displayName": "Post Office Green Label Ink",
+        "tonalRamp": [
+          "oklch(15% 0.012 130)",
+          "oklch(27% 0.024 130)",
+          "oklch(39% 0.034 130)",
+          "oklch(51% 0.040 130)",
+          "oklch(63% 0.040 130)",
+          "oklch(75% 0.032 130)",
+          "oklch(87% 0.020 130)",
+          "oklch(95% 0.008 130)"
+        ]
+      },
+      "reveal-play": {
+        "role": "secondary",
+        "displayName": "Court Green",
+        "tonalRamp": [
+          "oklch(15% 0.027 160)",
+          "oklch(27% 0.054 160)",
+          "oklch(39% 0.076 160)",
+          "oklch(51% 0.090 160)",
+          "oklch(63% 0.090 160)",
+          "oklch(75% 0.072 160)",
+          "oklch(87% 0.045 160)",
+          "oklch(95% 0.018 160)"
+        ]
+      },
+      "label-play-ground": {
+        "role": "neutral",
+        "displayName": "Court Green Label Ground",
+        "tonalRamp": [
+          "oklch(15% 0.012 160)",
+          "oklch(27% 0.024 160)",
+          "oklch(39% 0.034 160)",
+          "oklch(51% 0.040 160)",
+          "oklch(63% 0.040 160)",
+          "oklch(75% 0.032 160)",
+          "oklch(87% 0.020 160)",
+          "oklch(95% 0.008 160)"
+        ]
+      },
+      "label-play-ink": {
+        "role": "neutral",
+        "displayName": "Court Green Label Ink",
+        "tonalRamp": [
+          "oklch(15% 0.012 160)",
+          "oklch(27% 0.024 160)",
+          "oklch(39% 0.034 160)",
+          "oklch(51% 0.040 160)",
+          "oklch(63% 0.040 160)",
+          "oklch(75% 0.032 160)",
+          "oklch(87% 0.020 160)",
+          "oklch(95% 0.008 160)"
+        ]
+      },
+      "court-surface": {
+        "role": "secondary",
+        "displayName": "Court Surface Blue",
+        "tonalRamp": [
+          "oklch(15% 0.02 215)",
+          "oklch(27% 0.04 215)",
+          "oklch(39% 0.06 215)",
+          "oklch(51% 0.07 215)",
+          "oklch(63% 0.07 215)",
+          "oklch(75% 0.05 215)",
+          "oklch(87% 0.03 215)",
+          "oklch(95% 0.01 215)"
+        ]
+      },
+      "selection-ground": {
+        "role": "neutral",
+        "displayName": "Selection Ground",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(27% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "selection-ink": {
+        "role": "neutral",
+        "displayName": "Selection Ink",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(27% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "sun": {
+        "role": "secondary",
+        "displayName": "Sun",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(27% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "moon": {
+        "role": "secondary",
+        "displayName": "Moon",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(27% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "stars": {
+        "role": "secondary",
+        "displayName": "Stars",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(27% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "lamp-glow": {
+        "role": "secondary",
+        "displayName": "Lamp Glow",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(27% 0 0)",
+          "oklch(39% 0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(75% 0 0)",
+          "oklch(87% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "headlight": {
+        "role": "secondary",
+        "displayName": "Warm sedan headlight",
+        "tonalRamp": [
+          "oklch(15% 0.05 80)",
+          "oklch(27% 0.05 80)",
+          "oklch(39% 0.05 80)",
+          "oklch(51% 0.05 80)",
+          "oklch(63% 0.05 80)",
+          "oklch(75% 0.05 80)",
+          "oklch(87% 0.05 80)",
+          "oklch(95% 0.05 80)"
+        ]
+      },
+      "song-bars": {
+        "role": "secondary",
+        "displayName": "Quiet Lavender Bars",
+        "tonalRamp": [
+          "oklch(15% .03 300)",
+          "oklch(27% .03 300)",
+          "oklch(39% .03 300)",
+          "oklch(51% .03 300)",
+          "oklch(63% .03 300)",
+          "oklch(75% .03 300)",
+          "oklch(87% .03 300)",
+          "oklch(95% .03 300)"
+        ]
+      },
+      "night-star-field": {
+        "role": "secondary",
+        "displayName": "Night Star Field",
+        "tonalRamp": [
+          "oklch(15% .04 250)",
+          "oklch(27% .04 250)",
+          "oklch(39% .04 250)",
+          "oklch(51% .04 250)",
+          "oklch(63% .04 250)",
+          "oklch(75% .04 250)",
+          "oklch(87% .04 250)",
+          "oklch(95% .04 250)"
+        ]
+      },
+      "headlight-beam": {
+        "role": "secondary",
+        "displayName": "Headlight Beam",
+        "tonalRamp": [
+          "oklch(15% .04 80)",
+          "oklch(27% .04 80)",
+          "oklch(39% .04 80)",
+          "oklch(51% .04 80)",
+          "oklch(63% .04 80)",
+          "oklch(75% .04 80)",
+          "oklch(87% .04 80)",
+          "oklch(95% .04 80)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "article-body": {
+        "displayName": "Article prose",
+        "purpose": "Implemented future article template; no published articles yet."
+      },
+      "clock-digit": {
+        "displayName": "Mechanical clock",
+        "purpose": "Public Sans 27px/39px, weight500; 25px/36px on phones."
+      },
+      "greeting": {
+        "displayName": "Body-sized greeting",
+        "purpose": "16px/1.7 Public Sans medium; matches introduction scale at all widths."
+      },
+      "song-title": {
+        "displayName": "Song title",
+        "purpose": "13px/1.5 title above muted 12px artist."
+      },
+      "scene-heading": {
+        "displayName": "Quiet scene heading",
+        "purpose": "Muted 12px/1.5 Public Sans regular; 11px on phones, matching landmark label scale."
+      }
+    },
+    "shadows": [
+      {
+        "name": "scene-ground",
+        "value": "ShadowMaterial opacity 0.1",
+        "purpose": "Faint physical grounding inside the 3D canvas; no CSS shadow token."
+      },
+      {
+        "name": "scene-soft",
+        "value": "PCFSoftShadowMap; 2048px map; radius 4",
+        "purpose": "Directional soft cast shadows inside the procedural city."
+      },
+      {
+        "name": "contact-modal",
+        "value": "0 18px 80px #00000030",
+        "purpose": "Single ambient modal elevation; backdrop #07101b99."
+      },
+      {
+        "name": "clock-digit",
+        "value": "drop-shadow(0 2px 1px #0000000b)",
+        "purpose": "Tiny mechanical separation for split clock digits."
+      }
+    ],
+    "motion": [
+      {
+        "name": "camera-interpolation",
+        "value": "1 - exp(-dt * 8)",
+        "purpose": "Camera state smoothing; immediate under reduced motion."
+      },
+      {
+        "name": "car-orbit",
+        "value": "0.16 radians/second",
+        "purpose": "Default car travel; starts paused under reduced motion."
+      },
+      {
+        "name": "anchor-scroll",
+        "value": "smooth",
+        "purpose": "Portfolio navigation; immediate under reduced motion."
+      },
+      {
+        "name": "district-label-transition",
+        "value": "color .15s, background-color .15s",
+        "purpose": "Local active-label feedback; none under reduced motion."
+      },
+      {
+        "name": "theme-colors",
+        "value": "background-color .25s, color .25s",
+        "purpose": "Body theme changes; none under reduced motion."
+      },
+      {
+        "name": "project-chevron",
+        "value": "transform .2s; rotate(180deg) when open",
+        "purpose": "Disclosure state; none under reduced motion."
+      },
+      {
+        "name": "flip-away",
+        "value": ".22s cubic-bezier(.55,.08,.68,.53)",
+        "purpose": "Changed numeral upper leaf rotates to -90deg; no animation under reduced motion."
+      },
+      {
+        "name": "flip-in",
+        "value": ".3s cubic-bezier(.12,.7,.2,1) .22s",
+        "purpose": "Changed numeral lower leaf rotates from 90deg; no animation under reduced motion."
+      },
+      {
+        "name": "song-playback-bars",
+        "value": "song-bounce calc(.45s + var(--bar)*.017s) ease-in-out calc(var(--bar)*-.13s) infinite alternate",
+        "purpose": "34 bars scale .2 to1 only during actual unpaused, nonbuffering playback; reduced motion fixes active scale at .7."
+      },
+      {
+        "name": "sedan-wheel-travel",
+        "value": "rotationZ -= traveledDistance / wheelRadius",
+        "purpose": "Four axle pivots turn complete wheel assemblies; pause and reduced motion freeze travel."
+      },
+      {
+        "name": "copy-success-fill",
+        "value": ".4s cubic-bezier(.16,1,.3,1)",
+        "purpose": "Ink fill beneath unchanged copy email label; reset after1.8s, immediate fill under reduced motion."
+      },
+      {
+        "name": "gallery-arrow-reveal",
+        "value": "opacity .16s ease-out",
+        "purpose": "Reveal icon only within its corresponding image half on hover, focus, or active; no transition under reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide",
+        "value": "1400px"
+      },
+      {
+        "name": "middle-upper",
+        "value": "1000px"
+      },
+      {
+        "name": "stacked",
+        "value": "760px"
+      },
+      {
+        "name": "project-stack",
+        "value": "600px"
+      },
+      {
+        "name": "narrow",
+        "value": "360px"
+      },
+      {
+        "name": "compact-header-and-form",
+        "value": "380px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Shared Navigation",
+      "kind": "nav",
+      "description": "Only About and Blog destination links; the theme button is a sibling outside nav in the shared header-action group.",
+      "html": "<div class=\"ds-actions\"><nav class=\"ds-nav\"><a href=\"#about\" aria-current=\"page\">About</a><a href=\"#blog\">Blog</a></nav><button aria-label=\"Switch to dark mode\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"4\"/><path d=\"M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5\"/></svg></button></div>",
+      "css": ".ds-nav{display:flex;align-items:center;gap:22px;font:15px/1.5 PublicSans,Arial,sans-serif}.ds-nav button,.ds-nav a{font:inherit;color:var(--muted);border:0;background:none;padding:10px 0;text-decoration:none;cursor:pointer}.ds-nav button:hover,.ds-nav a:hover{color:var(--ink)}.ds-nav button:focus-visible,.ds-nav a:focus-visible{outline:2px solid var(--focus);outline-offset:5px;border-radius:0}@media(max-width:760px){.ds-nav{gap:13px;font-size:12px}} *{border-radius:0!important}.ds-actions{display:flex;align-items:center;gap:22px}.ds-actions>button{width:36px;height:42px;border:0;background:none;padding:0;color:var(--muted);cursor:pointer}.ds-actions>button:hover{color:var(--ink)}.ds-actions>button:focus-visible{outline:2px solid var(--focus);outline-offset:5px}@media(max-width:760px){.ds-actions{gap:16px}}",
+      "refersTo": "navigation"
+    },
+    {
+      "name": "Project Disclosure",
+      "kind": "custom",
+      "description": "Eight native dated entries; expanded text leads a 205px right preview across a 28px gap, stacking preview after text at 600px and below. Microsoft projects live in a separate initially closed experience disclosure. Technology metadata is a comma-separated paragraph with an ink Technologies: prefix.",
+      "html": "<details class=\"ds-project\"><summary><span>WiNGHacks</span><time>2026\u2013present</time><svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" aria-hidden=\"true\"><path d=\"m5 7.5 5 5 5-5\"/></svg></summary><p>A website and hacker portal built with the team.</p></details>",
+      "css": ".ds-project{border-top:1px solid var(--line);color:var(--ink);font:16px/1.75 PublicSans,Arial,sans-serif}.ds-project summary{display:flex;align-items:center;gap:18px;padding:23px 0;min-height:68px;list-style:none;cursor:pointer}.ds-project summary::-webkit-details-marker{display:none}.ds-project summary span{flex:1;font-weight:500}.ds-project time{font-size:13px;color:var(--muted)}.ds-project svg{width:18px;height:18px;color:var(--muted);transition:transform .2s}.ds-project[open] svg{transform:rotate(180deg)}.ds-project summary:hover span{color:var(--muted)}.ds-project summary:focus-visible{outline:2px solid var(--focus);outline-offset:5px;border-radius:0}.ds-project p{font-size:15px;color:var(--muted);padding-bottom:27px}@media(prefers-reduced-motion:reduce){.ds-project svg{transition:none}} *{border-radius:0!important}",
+      "refersTo": "project-disclosure"
+    },
+    {
+      "name": "Scene Label",
+      "kind": "button",
+      "refersTo": "scene-label",
+      "description": "Four theme-bound projected building landmarks with equivalent hover, raycast, and visible-focus district feedback. Court remains in scenery without its former label or leader.",
+      "html": "<div class=\"ds-labels\"><button class=\"ds-scene-label ds-projects\" type=\"button\">Projects</button><button class=\"ds-scene-label ds-experience\" type=\"button\">Experience</button><button class=\"ds-scene-label ds-about\" type=\"button\">About</button><button class=\"ds-scene-label ds-contact\" type=\"button\">Hello</button></div>",
+      "css": ".ds-scene-label{border:0;border-bottom:1px solid var(--muted);background:var(--paper);color:var(--muted);padding:5px 8px;font:12px/1.5 PublicSans, Arial, sans-serif;min-height:36px;cursor:pointer;transition:color .15s,background-color .15s}.ds-scene-label:hover{background:var(--ink);color:var(--paper);border-color:var(--muted)}.ds-scene-label:focus-visible{outline:2px solid var(--focus);outline-offset:5px;border-radius:0}@media(max-width:760px){.ds-scene-label{font-size:11px}}.ds-labels{display:flex;gap:8px;flex-wrap:wrap}.ds-projects:hover,.ds-projects.is-hovered,.ds-projects:focus-visible{background:#f0d4c7;color:#603d2c;border-color:#c58b77}.ds-experience:hover,.ds-experience.is-hovered,.ds-experience:focus-visible{background:#d4e4ee;color:#28485f;border-color:#7296ae}.ds-about:hover,.ds-about.is-hovered,.ds-about:focus-visible{background:#ecddc9;color:#5d4228;border-color:#c49a6f}.ds-contact:hover,.ds-contact.is-hovered,.ds-contact:focus-visible{background:#dfe9d6;color:#3c5130;border-color:#94aa82}.ds-play:hover,.ds-play.is-hovered,.ds-play:focus-visible{background:#d4e8df;color:#2c5344;border-color:#73aa8b}@media(prefers-reduced-motion:reduce){.ds-scene-label{transition:none}} *{border-radius:0!important}"
+    },
+    {
+      "name": "Scene Control",
+      "kind": "button",
+      "refersTo": "scene-control",
+      "description": "Right-aligned square zoom controls; no follow, reset, or pause buttons. The projected sun/moon also has a separate aligned 44px HTML theme target and a changing accessible label.",
+      "html": "<div class=\"ds-zoom-row\"><button class=\"ds-scene-control\" aria-label=\"Zoom in\">+</button><button class=\"ds-scene-control\" aria-label=\"Zoom out\">\u2212</button></div>",
+      "css": ".ds-zoom-row{display:flex;justify-content:flex-end;gap:6px}.ds-scene-control{font:18px/1.5 PublicSans,Arial,sans-serif;width:40px;min-height:40px;border:1px solid var(--line);border-radius:0;background:transparent;color:var(--muted);cursor:pointer}.ds-scene-control:hover{background:var(--soft);color:var(--ink)}.ds-scene-control:focus-visible{outline:2px solid var(--focus);outline-offset:5px} *{border-radius:0!important}"
+    },
+    {
+      "name": "Copy Email",
+      "kind": "button",
+      "description": "Outlined 110\u00d744px action retains the literal lowercase copy email label on success and failure. Success fills ink beneath the label for1.8s; copied/error results are announced only through screen-reader status, with no visible subtext. Reduced motion removes fill animation.",
+      "html": "<button class=\"ds-copy\"><span>copy email</span></button>",
+      "css": ".ds-copy{font:13px/1.5 PublicSans,Arial,sans-serif;min-height:40px;border:1px solid var(--line);border-radius:0;background:var(--paper);color:var(--muted);padding:7px 12px;cursor:pointer}.ds-copy:hover{color:var(--ink);border-color:var(--muted)}.ds-copy:focus-visible{outline:2px solid var(--focus);outline-offset:5px;border-radius:0} *{border-radius:0!important}.ds-copy{position:relative;overflow:hidden;isolation:isolate;min-width:110px;min-height:44px}.ds-copy>span{position:relative;z-index:1}.ds-copy:before{content:\"\";position:absolute;inset:0;background:var(--ink);transform:scaleX(0);transform-origin:left;z-index:0}.ds-copy.is-copied{color:var(--paper);border-color:var(--ink)}.ds-copy.is-copied:before{transform:scaleX(1);transition:transform .4s cubic-bezier(.16,1,.3,1)}@media(prefers-reduced-motion:reduce){.ds-copy.is-copied:before{transition:none}}",
+      "refersTo": "copy-email"
+    },
+    {
+      "name": "Form Field",
+      "kind": "input",
+      "description": "Compose-row field: horizontal visible From/Name/Subject label, transparent borderless input, thin row rule, native validation, shared focus.",
+      "html": "<label class=\"ds-field\"><span>From:</span><input type=\"email\" autocomplete=\"email\" placeholder=\"Your email\" required></label>",
+      "css": ".ds-field{display:flex;align-items:center;gap:12px;min-height:46px;padding:8px 0;border-bottom:1px solid var(--line);font:14px/1.6 PublicSans,Arial,sans-serif;color:var(--muted)}.ds-field>span{flex:0 0 54px}.ds-field input{flex:1;min-width:0;font:14px/1.6 PublicSans,Arial,sans-serif;border:0;background:transparent;padding:2px 0;color:var(--ink)}.ds-field input:focus{outline:2px solid var(--focus);outline-offset:2px}@media(max-width:380px){.ds-field>span{flex-basis:46px}}",
+      "refersTo": "form-input"
+    },
+    {
+      "name": "Send Message",
+      "kind": "button",
+      "description": "Compose-sheet Send action; disabled Sending\u2026 state and polite written success/error result.",
+      "html": "<button class=\"ds-send\" type=\"submit\">Send</button>",
+      "css": ".ds-send{font:14px/1.5 PublicSans,Arial,sans-serif;background:var(--ink);color:var(--paper);border:0;border-radius:0;padding:10px 24px;min-height:44px;cursor:pointer}.ds-send:hover{opacity:.85}.ds-send:disabled{opacity:.5;cursor:wait}.ds-send:focus-visible{outline:2px solid var(--focus);outline-offset:5px;border-radius:0} *{border-radius:0!important}",
+      "refersTo": "send-message"
+    },
+    {
+      "name": "Local Flip Clock",
+      "kind": "custom",
+      "refersTo": "clock-digit",
+      "description": "Static six-digit specimen of the live New York timer above the 3D scene. Production flips changed digits in .22s + .3s stages; reduced motion updates directly. Date and EST/EDT remain readable. Time is 12-hour with seconds and a visible muted 12px AM/PM marker; date and EST/EDT are unchanged.",
+      "html": "<div class=\"ds-clock\" role=\"timer\" aria-label=\"01:22:04 PM, New York\"><span>0</span><span>1</span><b>:</b><span>2</span><span>2</span><b>:</b><span>0</span><span>4</span><small class=\"ds-clock-period\">PM</small></div>",
+      "css": ".ds-clock{display:flex;align-items:center;gap:3px;font-variant-numeric:tabular-nums}.ds-clock span{width:26px;height:39px;font:500 27px/39px PublicSans,Arial,sans-serif;text-align:center;color:var(--ink);background:var(--soft);border-radius:0;filter:drop-shadow(0 2px 1px #0000000b);position:relative}.ds-clock span:after{content:\"\";position:absolute;left:0;right:0;top:50%;height:1px;background:var(--paper)}.ds-clock b{font-size:23px;font-weight:400;color:var(--muted);margin:0 2px}@media(max-width:760px){.ds-clock span{width:25px;height:36px;font-size:25px;line-height:36px}} *{border-radius:0!important}.ds-clock-period{font:500 12px/1.5 PublicSans,Arial,sans-serif;color:var(--muted);align-self:flex-end;margin:0 0 3px 5px}"
+    },
+    {
+      "name": "Selected Song",
+      "kind": "custom",
+      "refersTo": "song-card",
+      "description": "Technicolor custom card is the only visible player. Spotify iframe API engine stays clipped offscreen at -10000px, aria-hidden and outside tab order. Actual playback events drive bars and play/pause states; timeout status and external fallback remain. Original Spotify JPEG loads eagerly over a reserved 54px SVG music-note fallback; broken artwork hides without collapsing the slot. The artwork link remains named Technicolor on Spotify. Listening section heading: The vibe rn... .",
+      "html": "<div class=\"ds-song\"><a class=\"ds-art\" href=\"#song\" aria-label=\"Technicolor on Spotify\"><span class=\"ds-art-fallback\" aria-hidden=\"true\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.3\"><path d=\"M9 18V5l10-2v13M9 8l10-2\"/><ellipse cx=\"6\" cy=\"18\" rx=\"3\" ry=\"2\"/><ellipse cx=\"16\" cy=\"16\" rx=\"3\" ry=\"2\"/></svg></span><img src=\"./assets/technicolor.jpg\" alt=\"Technicolor album artwork\" loading=\"eager\"></a><div><a href=\"#song\">Technicolor</a><small>Kudasaibeats</small><div class=\"ds-bars\" aria-hidden=\"true\"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><button type=\"button\" aria-label=\"Listen to Technicolor\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 20 20\" aria-hidden=\"true\"><path d=\"m6 3 11 7-11 7Z\" fill=\"currentColor\"/></svg></button></div>",
+      "css": ".ds-song{width:320px;max-width:100%;min-height:82px;display:flex;align-items:center;gap:12px;padding:10px;border:1px solid var(--line);border-radius:0;font-family:PublicSans,Arial,sans-serif}.ds-song img{width:54px;height:54px;object-fit:cover}.ds-song>div{flex:1;min-width:0;text-align:center;line-height:1.5}.ds-song a{font-size:13px;color:var(--ink);text-decoration:none}.ds-song small{display:block;font-size:12px;color:var(--muted)}.ds-song button{width:32px;min-height:42px;border:0;padding:6px;background:transparent;color:var(--muted);cursor:pointer}.ds-song button:hover{color:var(--ink)}.ds-song button:focus-visible,.ds-song a:focus-visible{outline:2px solid var(--focus);outline-offset:5px}.ds-song button:disabled{opacity:.45;cursor:wait}.ds-bars{height:20px;display:flex;align-items:end;gap:2px;margin-top:4px;overflow:hidden}.ds-bars i{flex:1;min-width:1px;height:7px;background:#9791a5} *{border-radius:0!important}.ds-art{position:relative;display:block;flex:0 0 54px;width:54px;height:54px;line-height:0}.ds-art img{position:relative;z-index:1}.ds-art-fallback{position:absolute;inset:0;display:grid;place-items:center;background:var(--soft);color:var(--muted)}.ds-art-fallback svg{width:26px;height:26px}.ds-art img[hidden]{display:none}"
+    },
+    {
+      "name": "Experience Projects",
+      "kind": "custom",
+      "description": "Every experience has an initially closed native Learn more disclosure with supporting role details, a small rotating SVG chevron, and comma-separated technology metadata.",
+      "html": "<details class=\"ds-exp\"><summary><span>Learn more</span><svg viewBox=\"0 0 20 20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.4\" aria-hidden=\"true\"><path d=\"m5 7.5 5 5 5-5\"/></svg></summary><ul><li><strong>RouteCause.</strong> Commerce AI assistant work.</li><li><strong>Revoco.</strong> Incident context retrieval.</li></ul></details>",
+      "css": ".ds-exp{border-top:1px solid var(--line);margin-top:7px;font-family:PublicSans,Arial,sans-serif}.ds-exp summary{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:5px 0;font-size:13px;line-height:1.6;color:var(--muted);cursor:pointer;list-style:none}.ds-exp summary::-webkit-details-marker{display:none}.ds-exp summary:hover{color:var(--ink)}.ds-exp summary:focus-visible{outline:2px solid var(--focus);outline-offset:5px}.ds-exp svg{width:15px;height:15px;transition:transform .2s}.ds-exp[open] svg{transform:rotate(180deg)}.ds-exp ul{padding-left:17px;font-size:13px;line-height:1.65;color:var(--muted);margin:12px 0 0}.ds-exp li{margin-bottom:10px}.ds-exp strong{font-weight:500;color:var(--ink)}@media(prefers-reduced-motion:reduce){.ds-exp svg{transition:none}}"
+    },
+    {
+      "name": "Manual Adventures Gallery",
+      "kind": "custom",
+      "description": "Four contained WebP photos in a borderless square viewport. Transparent full-height left/right half buttons reveal their 36px white/black arrow icons only on respective hover, focus, or active press. Boundary arrows display:none; shared caption sits outside the frame; selectors and bounded keyboard navigation persist without autoplay.",
+      "html": "<div class=\"ds-gallery\"><div class=\"ds-gallery-viewport\"><div class=\"ds-gallery-image\">Contained travel photograph</div><button class=\"ds-gallery-arrow ds-prev\" aria-label=\"Previous photo\"><span class=\"ds-arrow-icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" aria-hidden=\"true\"><path d=\"M19 12H5m6-6-6 6 6 6\"/></svg></span></button><button class=\"ds-gallery-arrow ds-next\" aria-label=\"Next photo\"><span class=\"ds-arrow-icon\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" aria-hidden=\"true\"><path d=\"M5 12h14m-6-6 6 6-6 6\"/></svg></span></button></div><p>Photo caption</p><div class=\"ds-selectors\"><button aria-label=\"Photo 1\" aria-pressed=\"true\"><span></span></button><button aria-label=\"Photo 2\" aria-pressed=\"false\"><span></span></button><button aria-label=\"Photo 3\" aria-pressed=\"false\"><span></span></button><button aria-label=\"Photo 4\" aria-pressed=\"false\"><span></span></button></div></div>",
+      "css": ".ds-gallery{max-width:560px;color:var(--muted);font:13px/1.6 PublicSans,Arial,sans-serif}.ds-gallery-viewport{position:relative;border:0;isolation:isolate}.ds-gallery-image{height:390px;display:flex;align-items:center;justify-content:center}.ds-gallery>p{text-align:center;margin-top:12px}.ds-gallery-arrow{position:absolute;top:0;bottom:0;width:50%;height:100%;min-height:44px;border:0;background:transparent;color:#000;padding:18px;display:flex;align-items:center;z-index:2;cursor:pointer}.ds-prev{left:0;justify-content:flex-start}.ds-next{right:0;justify-content:flex-end}.ds-arrow-icon{display:grid;place-items:center;width:36px;height:36px;background:#fff;border:1px solid #000;opacity:0;transition:opacity .16s ease-out}.ds-gallery-arrow:hover .ds-arrow-icon,.ds-gallery-arrow:focus-visible .ds-arrow-icon,.ds-gallery-arrow:active .ds-arrow-icon{opacity:1}.ds-gallery-arrow:focus-visible{outline:2px solid var(--focus);outline-offset:-5px}.ds-gallery-arrow[hidden]{display:none}.ds-arrow-icon svg{width:22px;height:22px}.ds-selectors{display:flex;justify-content:center;margin-top:12px}.ds-selectors button{display:grid;place-items:center;width:34px;height:38px;padding:0;border:0;background:transparent;color:var(--muted);cursor:pointer}.ds-selectors span{display:block;width:7px;height:7px;border:1px solid currentColor}.ds-selectors [aria-pressed=true] span{background:var(--ink);border-color:var(--ink)}.ds-selectors button:hover span{background:var(--muted)}.ds-selectors button:focus-visible{outline:2px solid var(--focus);outline-offset:5px}@media(max-width:760px){.ds-gallery-image{height:340px}}@media(max-width:380px){.ds-gallery-image{height:300px}}@media(prefers-reduced-motion:reduce){.ds-arrow-icon{transition:none}}"
+    }
+  ],
+  "narrative": {
+    "northStar": "An explorable paper neighborhood",
+    "overview": "A friendly portfolio pairs immediately readable engineering experience with an explorable paper neighborhood. Neutral light and dark documents, a conversational introduction, exposed text navigation, and dated project disclosures keep the work approachable.\n\nThe city combines grayscale paper buildings with colored street scenery, trees, court, lamps, and sedan. Building districts reveal muted local color on hover or keyboard focus. The blog and future articles inherit the same Public Sans reading system, theme controls, and contact dialog without adding a city to reading pages.",
+    "keyCharacteristics": [
+      "Experience is visible alongside the city on desktop and before it on phones.",
+      "Public Sans, neutral themes, and open disclosure rows keep reading calm.",
+      "Paper buildings reveal local color; scenery and the sedan stay colored.",
+      "Homepage, blog, and future articles share a theme and contact shell."
+    ],
+    "rules": [
+      {
+        "name": "The Paper Monochrome Rule",
+        "body": "Keep the document neutral and building districts grayscale at rest; allow colored scenery, sedan, sun, moon, and lamp glow. Reveal building district color on hover or keyboard focus.",
+        "section": "colors"
+      },
+      {
+        "name": "The Read First Rule",
+        "body": "Keep identity and experience immediately readable, with the city beside them on desktop and after them on phones.",
+        "section": "typography"
+      },
+      {
+        "name": "The Scene Depth Rule",
+        "body": "Use soft physical shadows inside the city and one ambient modal shadow; keep reading content flat and unboxed.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Square Corner Rule",
+        "body": "All owned UI corners are square. A final universal rule sets border radius to (0) with important priority, overriding earlier rounded declarations. This applies to buttons, zoom controls, focus outlines, dialog, fields, project and travel images, clock panels, article code and quote surfaces, song card, embed frame, and favicon. The third-party player's internal artwork remains outside the site's styling control. The circular diorama base and naturally curved 3D geometry are scene silhouettes, not rounded UI containers.",
+        "section": "shapes"
+      }
+    ],
+    "dos": [
+      "Do preserve readable neutral theme pairs and use the shared CSS custom properties for new components.",
+      "Do keep compact experience before the city on narrow screens.",
+      "Do keep all owned UI corners square, including clock panels, fields, media, and zoom controls.",
+      "Do use native project disclosures, visible focus, and labelled modal fields with written status feedback.",
+      "Do keep colored scenery distinct from the buildings' grayscale-at-rest reveal behavior.",
+      "Do reuse the shell, themes, and contact dialog on blog and article pages.",
+      "Do respect reduced motion for body colors, chevrons, scene changes, and scrolling."
+    ],
+    "donts": [
+      "Don't introduce a decorative card scaffold into reading content.",
+      "Don't make scene interaction the only route to portfolio content or contact.",
+      "Don't invent published articles or unavailable project previews."
+    ]
+  }
+}

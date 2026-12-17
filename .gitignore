@@ -24,3 +24,11 @@ dist-ssr
 *.sw?
 
 /psds
+# Production build and local secrets
+.vercel/
+.env
+.env.*
+!.env.example
+
+.impeccable/review/
+.impeccable/mocks/

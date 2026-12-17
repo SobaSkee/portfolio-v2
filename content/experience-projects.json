@@ -1,0 +1,24 @@
+{
+  "id": "microsoft",
+  "title": "Microsoft experience",
+  "date": "Summer 2026",
+  "description": "Two internal projects from my Commerce + Ecosystems internship.",
+  "technologies": [
+    "Python",
+    "Kusto",
+    "MCP"
+  ],
+  "image": null,
+  "imageNote": "These projects were internal, so I can’t share screenshots.",
+  "bullets": [
+    [
+      "RouteCause",
+      "Helped an internal AI assistant find reliable product information and answer questions using live data."
+    ],
+    [
+      "Revoco",
+      "Built an AI agent that finds context from past incidents to help engineers investigate outages."
+    ]
+  ],
+  "links": {}
+}

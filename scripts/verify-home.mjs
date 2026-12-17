@@ -1,0 +1,15 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+const projects=JSON.parse(fs.readFileSync('content/projects.json','utf8'));
+const html=fs.readFileSync('dist/index.html','utf8');
+for(const p of projects)assert(html.includes(p.title),`Rendered ${p.title}`);
+for(const target of ['work','about','contact','main','hello'])assert(html.includes(`id="${target}"`));
+for(const m of html.matchAll(/(?:href|src)="\.\/([^"#]+)"/g))assert(fs.existsSync(`dist/${m[1].split('?')[0]}`),m[1]);
+assert(html.includes('id="paper-canvas"'));
+assert(html.indexOf('Microsoft')<html.indexOf('id="paper-canvas"'));
+assert(html.includes('./paper-scene.js'));
+assert(!html.includes('three.module.js'));
+assert(html.includes('content="index,follow"'));
+assert(/<details class="project-entry" id="project-winghacks" open>/.test(html));
+assert(html.includes('May 2027'));
+console.log('Homepage checks passed: all selected projects, local assets, anchors, integrated paper city, graduation, public metadata, and expanded WiNGHacks.');

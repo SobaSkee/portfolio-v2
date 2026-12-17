@@ -1,23 +1,35 @@
-🌐 Welcome to my personal website!
+# Stanley Ke’s portfolio
 
-Built to showcase my work, projects, and personality as a full stack developer. You can visit it live at [stanleyke.us](https://www.stanleyke.us).
+Source for [stanleyke.us](https://www.stanleyke.us). A minimal portfolio with an interactive paper NYC neighborhood, light/dark mode, experience disclosures, selected projects, travel gallery, custom Spotify controls, and a direct-send email form.
 
-📌 About the Site
+## Local development
 
-This site serves as a digital portfolio where I share:
+Use Node.js 20 or newer.
 
-    🔧 My development skills and stack
+```sh
+npm ci
+npm run dev
+```
 
-    🧠 Projects I’ve built and contributed to
+Open http://127.0.0.1:5173. After editing source, rebuild and refresh. `npm run preview` serves an existing build.
 
-    📄 My resume and contact info
+## Build and verify
 
-    🎾 Some of my interests and hobbies
+```sh
+npm run build
+npm run check
+```
 
-Thanks for stopping by!
+`site/` contains browser modules, styles, self-hosted dependencies, and assets. `content/` contains project data, the scene shell, and blog posts. `scripts/build-content.mjs` renders the homepage; WiNGHacks is expanded initially. `scripts/site-shell.mjs` owns the shared navigation, email dialog, and footer. Build output goes to ignored `dist/`.
 
-Feel free to connect with me!
+## Blog
 
-    Email: stanleyke.jobs@gmail.com
+Add a Markdown file under `content/posts/` with `title`, `date`, `description`, and `draft` frontmatter. Only posts with `draft: false` publish. `scripts/build-blog.mjs` builds the index and each post.
 
-    LinkedIn: linkedin.com/in/stanley-ke
+## Deployment
+
+Vercel uses the explicit static build in `vercel.json`: `npm run build`, output `dist/`. This overrides the previous React/Vite framework preset. Public output is indexable; the separate private design preview is unchanged. Previous site source is preserved in Git history.
+
+## Contact and media
+
+The form uses the existing public EmailJS browser configuration in `site/email-config.js`; these browser identifiers are not server secrets. Verification mocks message transport and sends no real email. The Spotify player uses the official embed API as its hidden playback engine. WebP photos and project previews retain origin sidecars, and Three.js carries its license under `site/vendor/`.
