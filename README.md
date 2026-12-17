@@ -36,3 +36,5 @@ The form uses the existing public EmailJS browser configuration in `site/email-c
 
 ## Link previews
 Open Graph and Twitter card metadata use the dedicated 1200×630 `site/assets/stanley-city-preview.jpg`, captured from the actual 3D city renderer. The homepage, blog index, and generated posts include their own canonical URL. Project screenshots are not the configured share image.
+
+Project headings include a concise two- or three-word description beside the name, wrapping within the title on narrow screens. Pingtan fills the gallery width; portrait slides keep their full compositions. Travel captions include country/state. Footer reads Stanley Ke · 2026.

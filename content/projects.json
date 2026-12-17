@@ -18,7 +18,8 @@
     "links": {
       "Website": "https://www.winghacks.com/",
       "GitHub": "https://github.com/WiNGHacks/WiNGHacks-Website"
-    }
+    },
+    "tagline": "Hackathon portal"
   },
   {
     "id": "caneeye",
@@ -38,7 +39,8 @@
     "imageAlt": "CaneEye project demonstration",
     "links": {
       "Devpost": "https://devpost.com/software/cane-t7v4oi"
-    }
+    },
+    "tagline": "Wearable vision assistant"
   },
   {
     "id": "powerlegal",
@@ -58,7 +60,8 @@
     "links": {
       "GitHub": "https://github.com/Kavipatel0/KnightHacks",
       "Devpost": "https://devpost.com/software/eagleeye-powerlegal"
-    }
+    },
+    "tagline": "AI legal workspace"
   },
   {
     "id": "gitflow",
@@ -80,7 +83,8 @@
     "links": {
       "GitHub": "https://github.com/hieunguyent12/shellhacks25",
       "Devpost": "https://devpost.com/software/gitflow-bzwcov"
-    }
+    },
+    "tagline": "Repository explorer"
   },
   {
     "id": "swamphacks",
@@ -90,7 +94,8 @@
     "technologies": [],
     "image": null,
     "imageNote": "I’ll add a public preview here when one is available.",
-    "links": {}
+    "links": {},
+    "tagline": "Hackathon platform"
   },
   {
     "id": "picklepals",
@@ -106,7 +111,8 @@
     "imageAlt": "PicklePals court discovery interface",
     "links": {
       "GitHub": "https://github.com/SobaSkee/PicklePals"
-    }
+    },
+    "tagline": "Court discovery"
   },
   {
     "id": "gatorai",
@@ -123,7 +129,8 @@
     "imageAlt": "GatorAI club website",
     "links": {
       "Website": "https://vercel-mirror-ten.vercel.app/"
-    }
+    },
+    "tagline": "AI club website"
   },
   {
     "id": "fortnite",
@@ -139,6 +146,7 @@
     "imageAlt": "Fortnite Pathfinder map and routing interface",
     "links": {
       "Website": "https://fortnite-pathfinder.vercel.app/"
-    }
+    },
+    "tagline": "Pathfinding visualizer"
   }
 ]

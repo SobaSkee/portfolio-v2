@@ -115,3 +115,7 @@ h1{font-size:16px;font-weight:500;line-height:1.7;letter-spacing:0;margin-bottom
 @media(prefers-reduced-motion:reduce){.gallery-arrow-icon{transition:none}}
 
 .clock-period{font:500 12px/1.5 PublicSans,Arial,sans-serif;color:var(--muted);align-self:flex-end;margin:0 0 3px 5px}
+
+/* Short project descriptions stay beside their names and wrap naturally. */
+.project-entry h3{display:flex;align-items:baseline;flex-wrap:wrap;gap:3px 10px;min-width:0}.project-entry h3 .project-tagline{font-size:12px;font-weight:400;line-height:1.6;color:var(--muted)}
+#adventure-0 .adventure-image img{object-fit:cover;object-position:center}
