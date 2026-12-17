@@ -1,2 +1,2 @@
-// Public browser identifiers from the existing portfolio EmailJS configuration.
-export const emailConfig={"serviceId": "service_hwlczn9", "templateId": "template_qh22bcb", "publicKey": "q-7fXj-XGjmOptIHd"};
+// Public browser identifiers for the Stanley portfolio EmailJS account.
+export const emailConfig={"serviceId":"service_1pmnwwl","templateId":"template_cnm8pas","publicKey":"1vDHT_uCRKYViphyN"};
