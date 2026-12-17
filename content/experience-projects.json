@@ -2,22 +2,26 @@
   "id": "microsoft",
   "title": "Microsoft experience",
   "date": "Summer 2026",
-  "description": "Two internal projects from my Commerce + Ecosystems internship.",
+  "description": "Extended Microsoft’s internal Commerce AI assistant to help engineers understand a new product domain.",
   "technologies": [
     "Python",
     "Kusto",
-    "MCP"
+    "Pytest"
   ],
   "image": null,
   "imageNote": "These projects were internal, so I can’t share screenshots.",
   "bullets": [
     [
       "RouteCause",
-      "Helped an internal AI assistant find reliable product information and answer questions using live data."
+      "Built tools connecting CommerceIQ to live Kusto data, product schemas, and converter functions, helping engineers understand existing products and implement new ones."
     ],
     [
-      "Revoco",
-      "Built an AI agent that finds context from past incidents to help engineers investigate outages."
+      "Response accuracy",
+      "Improved source selection accuracy by 10%, validating responses against live product data and expert findings through 97 Pytest tests and expert reviewed A/B evaluations."
+    ],
+    [
+      "Impact",
+      "Reduced repeated questions to experts by 75 minutes weekly and earned 2nd place in the Microsoft Commerce Challenge."
     ]
   ],
   "links": {}

@@ -8,7 +8,7 @@ assert.equal(winter.period,'PM');assert.equal(midnight.period,'AM');
 const noon=clockParts(new Date('2026-12-17T17:00:00Z'));assert.equal(noon.time,'12:00:00 PM');assert.equal(clockParts(new Date('2026-12-17T18:00:00Z')).time,'01:00:00 PM');
 assert.equal(winter.zone,'New York · EST');assert.equal(clockParts(new Date('2026-07-01T16:00:00Z')).zone,'New York · EDT');
 const html=fs.readFileSync('dist/index.html','utf8');
-assert(html.includes('A beach somewhere in Pingtan, China · Nov 2026'));assert(html.includes('family’s restaurant'));assert(html.includes('one prompt approval at a time'));assert(!html.includes('class="intro-personal"'));assert(html.includes('Stanley_Ke_Resume_Oct_2026.pdf'));assert(!html.includes('Stanley_Ke_Resume_Jan_2026.pdf'));assert(html.includes('id="microsoft-details"'));assert(!html.includes('Intro to Databases'));assert(html.includes('UF College of Medicine'));
+assert(html.includes('A beach somewhere in Pingtan, China · Nov 2026'));assert(html.includes('family’s restaurant'));assert(html.includes('collecting new ways to think'));assert(!html.includes('class="intro-personal"'));assert(html.includes('Stanley_Ke_Resume_Oct_2026.pdf'));assert(!html.includes('Stanley_Ke_Resume_Jan_2026.pdf'));assert(html.includes('id="microsoft-details"'));assert(!html.includes('Intro to Databases'));assert(html.includes('UF College of Medicine'));
 assert(html.includes('https://open.spotify.com/track/3UVVDIkcEJSqpUcTIpC8b4'));assert(html.includes('Technicolor'));assert(!html.includes('work-hint'));assert(!html.includes('city-backlink'));assert(!html.includes('project-microsoft'));assert(html.indexOf('local-time')<html.indexOf('paper-canvas'));assert(html.includes('A snapshot of my journey'));
 assert(!html.includes('(Jan 2026)'));assert(!html.includes('paper-ride'));assert(!html.includes('paper-reset'));assert(!html.includes('paper-pause'));
 console.log('Personal touches verified: New York midnight/date and DST formatting, photo/story, selected song, résumé, and zoom-only controls.');
@@ -35,6 +35,6 @@ assert(!html.includes('data-place="play"'));assert(html.includes('Have something
 const nav=html.match(/<nav aria-label="Main navigation">(.*?)<\/nav>/s)[1];
 assert(nav.includes('>About</a>'));assert(nav.includes('>Blog</a>'));assert.equal((nav.match(/<a /g)||[]).length,2);
 const experience=html.slice(html.indexOf('<section id="experience"'),html.indexOf('<section class="paper-scene"'));
-assert(!/67%|1,500|10,000|30\+/.test(experience));
+assert(/67%/.test(experience));assert(!experience.includes('swamphacks-experience'));assert(!experience.includes('Revoco'));
 assert(html.includes('class="spotify-engine" aria-hidden="true"'));
 console.log('Curation verified: eight selected projects, concise copy, technology labels, two navigation links, and private playback engine.');

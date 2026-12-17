@@ -90,12 +90,19 @@
     "id": "swamphacks",
     "title": "SwampHacks",
     "date": "2026",
-    "description": "A hackathon portal built with the team to bring applications, badges, inventory, teams, and application history into one place.",
-    "technologies": [],
-    "image": null,
-    "imageNote": "I’ll add a public preview here when one is available.",
-    "links": {},
-    "tagline": "Hackathon platform"
+    "description": "Built hacker dashboard features for QR code check ins, RFID badge assignment, and inventory redemption, helping organizers track remaining stock and per person limits. Developed a modular Discord bot supporting 1,500+ members with automated moderation and mentor support tickets, hosted on a private VPS.",
+    "technologies": [
+      "React",
+      "Python",
+      "RFID",
+      "QR codes"
+    ],
+    "image": "swamphacks.webp",
+    "links": {
+      "GitHub": "https://github.com/swamphacks/core"
+    },
+    "tagline": "Hackathon platform",
+    "imageAlt": "SwampHacks inventory dashboard showing item stock and redemption controls with sample data"
   },
   {
     "id": "picklepals",
