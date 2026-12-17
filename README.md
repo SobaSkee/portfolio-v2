@@ -33,3 +33,6 @@ Vercel uses the explicit static build in `vercel.json`: `npm run build`, output 
 ## Contact and media
 
 The form uses the existing public EmailJS browser configuration in `site/email-config.js`; these browser identifiers are not server secrets. Verification mocks message transport and sends no real email. The Spotify player uses the official embed API as its hidden playback engine. WebP photos and project previews retain origin sidecars, and Three.js carries its license under `site/vendor/`.
+
+## Link previews
+Open Graph and Twitter card metadata use the dedicated 1200×630 `site/assets/stanley-city-preview.jpg`, captured from the actual 3D city renderer. The homepage, blog index, and generated posts include their own canonical URL. Project screenshots are not the configured share image.

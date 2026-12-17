@@ -13,3 +13,8 @@ assert(html.includes('content="index,follow"'));
 assert(/<details class="project-entry" id="project-winghacks" open>/.test(html));
 assert(html.includes('May 2027'));
 console.log('Homepage checks passed: all selected projects, local assets, anchors, integrated paper city, graduation, public metadata, and expanded WiNGHacks.');
+
+assert(html.includes('property="og:image" content="https://www.stanleyke.us/assets/stanley-city-preview.jpg"'));
+assert(html.includes('name="twitter:card" content="summary_large_image"'));
+assert(fs.existsSync('dist/assets/stanley-city-preview.jpg'));
+assert(fs.readFileSync('dist/blog/index.html','utf8').includes('property="og:url" content="https://www.stanleyke.us/blog/"'));
